@@ -1,0 +1,5 @@
+# Buscadores podem indexar a página de links e o portfólio.
+User-agent: *
+Allow: /
+
+Sitemap: https://larissakcarvalho.github.io/sitemap.xml
