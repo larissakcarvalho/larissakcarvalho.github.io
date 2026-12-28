@@ -11,6 +11,17 @@
 <meta property="og:title" content="Larissa Carvalho — links">
 <meta property="og:description" content="Portfólio, redes sociais e projetos de Larissa Carvalho.">
 <meta property="og:url" content="https://larissakcarvalho.github.io/">
+<meta property="og:locale" content="pt_BR">
+<!-- Imagem de compartilhamento: a foto do perfil, servida do próprio domínio. -->
+<meta property="og:image" content="https://larissakcarvalho.github.io/foto.jpg">
+<meta property="og:image:width" content="150">
+<meta property="og:image:height" content="150">
+<meta property="og:image:alt" content="Foto de Larissa Carvalho">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Larissa Carvalho — links">
+<meta name="twitter:description" content="Portfólio, redes sociais e projetos de Larissa Carvalho.">
+<meta name="twitter:image" content="https://larissakcarvalho.github.io/foto.jpg">
+<link rel="canonical" href="https://larissakcarvalho.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c3aed'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ELC%3C/text%3E%3C/svg%3E">
 <style>
   :root{
@@ -111,7 +122,7 @@
 <body>
 <main class="wrap">
   <header>
-    <img class="photo" src="foto.jpg" alt="Foto de Larissa Carvalho" width="104" height="104">
+    <img class="photo" src="foto.jpg" srcset="foto.jpg 150w" sizes="(max-width: 480px) 72px, (max-width: 820px) 84px, 104px" alt="Foto de Larissa Carvalho" width="104" height="104">
     <div>
       <p class="eyebrow">Jaguaruana/CE · Remoto</p>
       <h1>Larissa Carvalho</h1>
@@ -164,6 +175,11 @@
             <div><strong>Agensi</strong><span>Honest Job Match Coach e meu perfil de criadora</span></div>
             <span class="arrow" aria-hidden="true">↗</span>
           </a>
+          <a class="card" href="mailto:larissak.decarvalho@gmail.com">
+            <div class="icon" aria-hidden="true">@</div>
+            <div><strong>E-mail</strong><span>larissak.decarvalho@gmail.com</span></div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
     </div>
@@ -171,6 +187,11 @@
     <section aria-labelledby="projetos">
       <h2 id="projetos">Projetos no ar</h2>
       <div class="links">
+        <a class="card" href="https://da-pra-fazer-two.vercel.app">
+          <div class="icon" aria-hidden="true">DF</div>
+          <div><strong>Dá pra Fazer</strong><span>Receitas rápidas com os ingredientes que você já tem em casa</span></div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
         <a class="card" href="https://match-vagas-tau.vercel.app">
           <div class="icon" aria-hidden="true">MV</div>
           <div><strong>Match Vagas</strong><span>Compatibilidade explicada entre perfil e vaga</span></div>
@@ -192,7 +213,8 @@
 
   <footer>Feito por Larissa Carvalho · React · TypeScript · Next.js · Node.js</footer>
 </main>
-<div class="toast" id="toast" role="status" aria-live="polite">Link copiado</div>
+<!-- O texto entra só na hora do aviso, para o leitor de tela não anunciar nada no carregamento. -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
   const button = document.getElementById('share');
   const toast = document.getElementById('toast');
@@ -201,6 +223,7 @@
     try {
       if (navigator.share) { await navigator.share(data); return; }
       await navigator.clipboard.writeText(location.href);
+      toast.textContent = 'Link copiado';
       toast.classList.add('show');
       setTimeout(() => toast.classList.remove('show'), 2200);
     } catch (error) {
