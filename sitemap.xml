@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Mapa do site: só as duas páginas públicas deste domínio. -->
+<!-- Mapa do site: só a página de links. O /portfolio/ é um redirecionamento cuja
+     canonical aponta para fora deste domínio, então não entra no sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://larissakcarvalho.github.io/</loc></url>
-  <url><loc>https://larissakcarvalho.github.io/portfolio/</loc></url>
 </urlset>

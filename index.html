@@ -32,7 +32,8 @@
   *{box-sizing:border-box}
   body{
     margin:0; min-height:100svh; color:var(--ink);
-    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    /* Fonte do sistema: nenhuma fonte externa é carregada nesta página. */
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
     background:
       radial-gradient(55rem 34rem at 12% -8%, rgba(139,92,246,.38), transparent 62%),
       radial-gradient(48rem 30rem at 105% 12%, rgba(109,40,217,.30), transparent 60%),
@@ -122,7 +123,8 @@
 <body>
 <main class="wrap">
   <header>
-    <img class="photo" src="foto.jpg" srcset="foto.jpg 150w" sizes="(max-width: 480px) 72px, (max-width: 820px) 84px, 104px" alt="Foto de Larissa Carvalho" width="104" height="104">
+    <!-- Foto única de 150px exibida menor; sem srcset de um candidato só. -->
+    <img class="photo" src="foto.jpg" alt="Foto de Larissa Carvalho" width="104" height="104">
     <div>
       <p class="eyebrow">Jaguaruana/CE · Remoto</p>
       <h1>Larissa Carvalho</h1>
@@ -142,6 +144,11 @@
         <div class="links">
           <a class="card primary" href="https://muse.ai/s/site-portfolio-pessoal-xmxe6xwxaxixg8emxo/tltco81BxSHwxtWLnH7hP29PLrcnF0A7_-RHNXl0rl8">
             <div><strong>Portfólio</strong><span>Projetos, formação, currículo e contato</span></div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card" href="https://muse.ai/s/pagina-de-servicos-xsxi745r1xfnxyxe/D2ebfNAdp2Le0XbrVGZgCl6-hlERlhxb3mZPeCexX6U">
+            <div class="icon" aria-hidden="true">S</div>
+            <div><strong>Serviços de sites</strong><span>Criação de sites para negócios — pacotes e orçamento</span></div>
             <span class="arrow" aria-hidden="true">↗</span>
           </a>
           <a class="card" href="https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2">
@@ -170,7 +177,7 @@
             <div><strong>Instagram pessoal</strong><span>@l4ress4</span></div>
             <span class="arrow" aria-hidden="true">↗</span>
           </a>
-          <a class="card" href="https://www.agensi.io/users/larissa-k-carvalho">
+          <a class="card" href="https://www.agensi.io/creators/larissa-k-carvalho">
             <div class="icon" aria-hidden="true">A</div>
             <div><strong>Agensi</strong><span>Honest Job Match Coach e meu perfil de criadora</span></div>
             <span class="arrow" aria-hidden="true">↗</span>
